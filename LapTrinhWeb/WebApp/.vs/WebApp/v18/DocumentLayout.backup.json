@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mypc\\Downloads\\LapTrinhWeb\\WebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{097D08E1-0014-4DDE-8808-2244347B6669}|WebApp\\WebApp.csproj|c:\\users\\mypc\\downloads\\laptrinhweb\\webapp\\webapp\\webapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{097D08E1-0014-4DDE-8808-2244347B6669}|WebApp\\WebApp.csproj|solutionrelative:webapp\\webapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097D08E1-0014-4DDE-8808-2244347B6669}|WebApp\\WebApp.csproj|c:\\users\\mypc\\downloads\\laptrinhweb\\webapp\\webapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097D08E1-0014-4DDE-8808-2244347B6669}|WebApp\\WebApp.csproj|solutionrelative:webapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097D08E1-0014-4DDE-8808-2244347B6669}|WebApp\\WebApp.csproj|c:\\users\\mypc\\downloads\\laptrinhweb\\webapp\\webapp\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097D08E1-0014-4DDE-8808-2244347B6669}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApp",
+              "DocumentMoniker": "C:\\Users\\mypc\\Downloads\\LapTrinhWeb\\WebApp\\WebApp\\WebApp.csproj",
+              "RelativeDocumentMoniker": "WebApp\\WebApp.csproj",
+              "ToolTip": "C:\\Users\\mypc\\Downloads\\LapTrinhWeb\\WebApp\\WebApp\\WebApp.csproj*",
+              "RelativeToolTip": "WebApp\\WebApp.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-22T11:14:30.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\mypc\\Downloads\\LapTrinhWeb\\WebApp\\WebApp\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebApp\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\mypc\\Downloads\\LapTrinhWeb\\WebApp\\WebApp\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebApp\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAYwIgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T11:04:36.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\mypc\\Downloads\\LapTrinhWeb\\WebApp\\WebApp\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\mypc\\Downloads\\LapTrinhWeb\\WebApp\\WebApp\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T11:04:36.599Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

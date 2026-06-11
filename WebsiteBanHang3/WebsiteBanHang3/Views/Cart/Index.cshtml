@@ -1,0 +1,36 @@
+﻿@model List<WebsiteBanHang3.Models.Cart>
+
+<h2>Giỏ hàng</h2>
+
+<table class="table">
+    <tr>
+        <th>Tên sản phẩm</th>
+        <th>Giá</th>
+        <th>Số lượng</th>
+        <th>Thành tiền</th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.ProductName</td>
+            <td>@item.Price.ToString("N0") đ</td>
+            <td>@item.Quantity</td>
+            <td>@item.TotalPrice.ToString("N0") đ</td>
+
+            <td>
+                <a asp-action="Remove"
+                       asp-route-productId="@item.ProductId"
+                       class="btn btn-danger">
+                    Xóa
+                </a>
+            </td>
+        </tr>
+    }
+</table>
+
+<h4>
+    Tổng tiền:
+    @Model.Sum(x => x.TotalPrice).ToString("N0") đ
+</h4>

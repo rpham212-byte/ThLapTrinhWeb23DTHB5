@@ -3,7 +3,15 @@ using Microsoft.EntityFrameworkCore;
 using WebsiteBanHang3.Models;
 using WebsiteBanHang3.Repositories;
 
+
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddDistributedMemoryCache();
+
+builder.Services.AddSession(options =>
+{
+    options.IdleTimeout = TimeSpan.FromMinutes(30);
+});
 
 // Đăng ký DbContext với SQL Server
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
@@ -51,6 +59,7 @@ app.UseRouting();
 // Thêm Authentication trước Authorization
 app.UseAuthentication();
 app.UseAuthorization();
+app.UseSession();
 
 app.UseEndpoints(endpoints =>
 {

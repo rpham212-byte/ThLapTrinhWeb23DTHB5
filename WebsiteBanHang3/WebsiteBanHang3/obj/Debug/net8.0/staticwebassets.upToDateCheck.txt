@@ -1,4 +1,6 @@
+wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\images\fc88293d-ec46-45cd-8a15-f6cf764fd0f7_Screenshot 2026-06-04 163245.png
 wwwroot\images\Screenshot 2026-04-12 092957.png
 wwwroot\images\Screenshot 2026-04-12 093651.png
 wwwroot\images\Screenshot 2026-04-21 192500.png
@@ -60,4 +62,3 @@ wwwroot\lib\jquery\dist\jquery.js
 wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
-wwwroot\css\site.css

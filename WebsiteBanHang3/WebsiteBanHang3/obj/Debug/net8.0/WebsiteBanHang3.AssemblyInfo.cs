@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebsiteBanHang3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f420b823b6471a67e0e31083fb5165ecc998f104")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c325e7d55fb168c5a1b9d06ce38af6a74233c990")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebsiteBanHang3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebsiteBanHang3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

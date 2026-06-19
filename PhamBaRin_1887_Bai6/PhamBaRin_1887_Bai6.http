@@ -1,0 +1,6 @@
+@PhamBaRin_1887_Bai6_HostAddress = http://localhost:5213
+
+GET {{PhamBaRin_1887_Bai6_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
